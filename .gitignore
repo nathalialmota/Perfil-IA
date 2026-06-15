@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+perfil_ia.db
+.streamlit/secrets.toml
